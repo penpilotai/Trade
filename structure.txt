@@ -1,0 +1,44 @@
+|  .env.local
+|  .gitignore
+|  app
+|  |  favicon.ico
+|  |  globals.css
+|  |  layout.tsx
+|  |  page.tsx
+|  |  types.d.ts
+|  components
+|  |  ui
+|  |  |  badge.tsx
+|  |  |  button.tsx
+|  |  |  card.tsx
+|  |  |  input.tsx
+|  |  |  label.tsx
+|  |  |  select.tsx
+|  |  |  separator.tsx
+|  |  |  sheet.tsx
+|  |  |  textarea.tsx
+|  components.json
+|  eslint.config.mjs
+|  lib
+|  |  config
+|  |  |  content.ts
+|  |  |  site.ts
+|  |  constants
+|  |  |  trading.ts
+|  |  data
+|  |  |  bots.ts
+|  |  |  testimonials.ts
+|  |  utils
+|  |  |  formatters.ts
+|  |  |  validation.ts
+|  |  utils.ts
+|  next-env.d.ts
+|  next.config.ts
+|  notes.txt
+|  package-lock.json
+|  package.json
+|  postcss.config.mjs
+|  public
+|  README.md
+|  structure.txt
+|  tsconfig.json
